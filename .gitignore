@@ -1,0 +1,4 @@
+venv/
+student.db
+_pycache_/
+.env
